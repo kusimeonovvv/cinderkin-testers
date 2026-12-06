@@ -1,0 +1,418 @@
+{
+  "schema": "ecr.trace/0",
+  "id": "malik-20261206T171728",
+  "adapter": {
+    "id": "mobile-maestro"
+  },
+  "persona": {
+    "id": "malik",
+    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
+    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "locale": "en-US",
+    "context": {
+      "platform": "android",
+      "device": "Pixel 7, Android 14",
+      "fontScale": 1.0,
+      "theme": "dark"
+    }
+  },
+  "params": [],
+  "invariants": [],
+  "steps": [
+    {
+      "id": "s1",
+      "action": {
+        "kind": "launchApp",
+        "appId": "com.cinderkin.app",
+        "clearState": true
+      },
+      "checkpoints": []
+    },
+    {
+      "id": "s2",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue as Solo Player (No Login)",
+          "index": 0
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "01",
+        "point": [
+          540,
+          876
+        ],
+        "bounds": [
+          209,
+          844,
+          871,
+          906
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "71%,10%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "02",
+        "point": [
+          770,
+          232
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue with Discord"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "03",
+        "point": [
+          102,
+          1166
+        ],
+        "bounds": [
+          377,
+          1173,
+          776,
+          1230
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Welcome back"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "04",
+        "point": [
+          780,
+          386
+        ],
+        "bounds": [
+          53,
+          357,
+          1028,
+          463
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "9%,54%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "05",
+        "point": [
+          102,
+          1302
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "50%,96%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "06",
+        "point": [
+          540,
+          2312
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "71%,83%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "07",
+        "point": [
+          764,
+          2000
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue as Solo Player (No Login)",
+          "index": 1
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "08",
+        "point": [
+          338,
+          2250
+        ],
+        "bounds": [
+          279,
+          2219,
+          858,
+          2273
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,75%",
+        "to": "50%,25%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "09",
+        "from": [
+          540,
+          1800
+        ],
+        "to": [
+          540,
+          600
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue as Solo Player (No Login)",
+          "index": 1
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10",
+        "point": [
+          538,
+          2250
+        ],
+        "bounds": [
+          279,
+          2219,
+          858,
+          2273
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue as Solo Player (No Login)",
+          "index": 1
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "11",
+        "point": [
+          738,
+          2250
+        ],
+        "bounds": [
+          279,
+          2219,
+          858,
+          2273
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,75%",
+        "to": "50%,25%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "12",
+        "from": [
+          540,
+          1800
+        ],
+        "to": [
+          540,
+          600
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,79%",
+        "to": "50%,12%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13",
+        "from": [
+          540,
+          1900
+        ],
+        "to": [
+          540,
+          300
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s15",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,79%",
+        "to": "50%,12%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13",
+        "from": [
+          540,
+          1900
+        ],
+        "to": [
+          540,
+          300
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Continue as Solo Player (No Login)",
+          "index": 1
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "14",
+        "point": [
+          938,
+          2250
+        ],
+        "bounds": [
+          279,
+          2219,
+          858,
+          2273
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "lastScreen": "15"
+  },
+  "provenance": {
+    "exploredAt": "2026-12-06T17:17:28Z",
+    "agent": "mobile-agent-testers",
+    "model": "claude-sonnet-5-5"
+  }
+}
